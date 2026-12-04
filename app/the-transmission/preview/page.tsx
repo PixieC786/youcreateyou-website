@@ -6,7 +6,6 @@ import Link from 'next/link'
 import SectionLabel from '@/components/ui/SectionLabel'
 import Button from '@/components/ui/Button'
 import BeginPracticeButton from '@/components/ui/BeginPracticeButton'
-import AudioSample from '@/components/ui/AudioSample'
 import { captureAbandonedEmail } from '@/lib/checkout'
 
 const EASE = [0.22, 1, 0.36, 1] as const
@@ -162,9 +161,6 @@ export default function TransmissionPreviewPage() {
               </h1>
             </div>
 
-            <div className="flex justify-center mb-12">
-              <AudioSample />
-            </div>
 
             <div
               className="font-body text-[1.02rem] leading-[1.95]"
