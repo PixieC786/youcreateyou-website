@@ -6,6 +6,7 @@ import Link from 'next/link'
 import { motion } from 'framer-motion'
 import SectionLabel from '@/components/ui/SectionLabel'
 import Button from '@/components/ui/Button'
+import ListenTransmission from '@/components/ui/ListenTransmission'
 import { beginCheckout } from '@/lib/checkout'
 import { supabase } from '@/lib/supabase'
 
@@ -186,6 +187,7 @@ export default function Pricing() {
                   <span>
                     <span className="font-body text-[15px]" style={{ color: 'rgba(240,236,255,0.88)' }}>Audiobook Access</span>
                     <span className="block font-body text-[13px] leading-[1.6] text-[rgba(235,228,255,0.5)] mt-0.5">Inside the app</span>
+                    <ListenTransmission />
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
@@ -278,6 +280,7 @@ export default function Pricing() {
                   <span>
                     <span className="font-body text-[15px]" style={{ color: 'rgba(240,236,255,0.88)' }}>Audiobook Access</span>
                     <span className="block font-body text-[13px] leading-[1.6] text-[rgba(235,228,255,0.5)] mt-0.5">Inside the app</span>
+                    <ListenTransmission />
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
