@@ -142,7 +142,7 @@ export default function Pricing() {
             <div className="relative aspect-[4/3] w-full">
               <Image
                 src="/images/bundle-digital.png"
-                alt="App + Ebook — what's included"
+                alt="App + Ebook + Audiobook — what's included"
                 fill
                 sizes="(max-width: 768px) 92vw, 540px"
                 className="object-cover"
@@ -152,7 +152,7 @@ export default function Pricing() {
 
             <div className="p-7 md:p-8 flex flex-col flex-1">
               <p className="font-mono text-[11px] tracking-[0.3em] uppercase text-[rgba(200,138,255,0.8)] mb-2">Digital</p>
-              <h3 className="font-display italic font-light text-[1.75rem] text-[#f0ecff] leading-tight mb-1">App + Ebook</h3>
+              <h3 className="font-display italic font-light text-[1.75rem] text-[#f0ecff] leading-tight mb-1">App + Ebook + Audiobook</h3>
               <p className="font-body text-[13px] text-[rgba(235,228,255,0.5)] mb-5">Lifetime access, digital only</p>
 
               <p className="mb-2">
