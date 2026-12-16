@@ -100,7 +100,7 @@ function WaitlistForm() {
         disabled={status === 'submitting'}
         className="w-full justify-center"
       >
-        {status === 'submitting' ? 'Joining…' : 'Join The Waitlist'}
+        {status === 'submitting' ? 'Joining…' : "Tell Me When It's Ready"}
       </Button>
     </form>
   )
