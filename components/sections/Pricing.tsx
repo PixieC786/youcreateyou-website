@@ -8,6 +8,7 @@ import SectionLabel from '@/components/ui/SectionLabel'
 import Button from '@/components/ui/Button'
 import ListenTransmission from '@/components/ui/ListenTransmission'
 import { beginCheckout } from '@/lib/checkout'
+import { useHoldAnchor } from '@/lib/useHoldAnchor'
 import { supabase } from '@/lib/supabase'
 
 const EASE = [0.22, 1, 0.36, 1] as const
@@ -106,6 +107,14 @@ function WaitlistForm() {
 }
 
 export default function Pricing() {
+  useHoldAnchor('pricing')
+
+  // Backing out of Stripe returns here, not to the top of the page.
+  const buyFromCard = () => {
+    window.history.replaceState(window.history.state, '', '#pricing')
+    beginCheckout()
+  }
+
   return (
     <section id="pricing" className="relative pt-10 pb-24 md:pt-14 md:pb-32 overflow-hidden">
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[320px] h-px bg-gradient-to-r from-transparent via-[rgba(179,136,255,0.18)] to-transparent" />
@@ -208,7 +217,7 @@ export default function Pricing() {
               </ul>
 
               <Button
-                onClick={() => beginCheckout()}
+                onClick={buyFromCard}
                 variant="solid"
                 size="lg"
                 className="w-full justify-center mt-auto"
