@@ -197,7 +197,7 @@ export default function TransmissionPreviewPage() {
                 a practice inside the app.
               </p>
               <BeginPracticeButton variant="primary" size="lg">
-                Begin Your Practice — $97
+                Begin Your Practice — $147
               </BeginPracticeButton>
               <Link
                 href="/the-transmission"

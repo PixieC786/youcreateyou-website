@@ -156,10 +156,10 @@ export default function Pricing() {
               <p className="font-body text-[13px] text-[rgba(235,228,255,0.5)] mb-5">Lifetime access, digital only</p>
 
               <p className="mb-2">
-                <span className="font-display italic text-[2.6rem]" style={{ color: 'rgba(200,166,255,1)' }}>$97</span>
+                <span className="font-display italic text-[2.6rem]" style={{ color: 'rgba(200,166,255,1)' }}>$147</span>
                 <span className="font-mono text-[11px] tracking-[0.2em] text-[rgba(235,228,255,0.45)] ml-2">USD · one time</span>
               </p>
-              <p className="font-body text-[13px] text-[rgba(235,228,255,0.5)] mb-6">$147 once the audiobook ships — yours free today if you buy now</p>
+              <p className="font-body text-[13px] text-[rgba(235,228,255,0.5)] mb-6">Full audiobook included — over 5 hours, inside the app</p>
 
               <ul className="space-y-4 mb-8">
                 <li className="flex items-start gap-3">

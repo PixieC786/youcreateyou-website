@@ -5,12 +5,12 @@ import { motion } from 'framer-motion'
 const EASE = [0.22, 1, 0.36, 1] as const
 
 const ITEMS = [
-  { label: 'The Transmission — the full ebook', value: 29 },
+  { label: 'The Transmission — the full ebook + audiobook', value: 29 },
   { label: 'Lifetime app access — every portal & tool', value: 237 },
 ]
 
 const TOTAL = ITEMS.reduce((sum, item) => sum + item.value, 0)
-const PRICE = 97
+const PRICE = 147
 const SAVINGS = TOTAL - PRICE
 
 export default function ValueStack({ className }: { className?: string }) {

@@ -135,8 +135,8 @@ export default function TermsPage() {
 
         <H3>Pricing</H3>
         <P>
-          The Transmission ebook and lifetime access to the app are sold together as a single
-          <Strong> $97, one-time payment</Strong>. This is not a subscription — there is nothing
+          The Transmission ebook, its audiobook and lifetime access to the app are sold together as a single
+          <Strong> $147, one-time payment</Strong>. This is not a subscription — there is nothing
           to renew, and nothing that auto-charges you again.
         </P>
 
@@ -160,9 +160,9 @@ export default function TermsPage() {
 
         <H3>Price changes</H3>
         <P>
-          We may change the price for new purchases at any time — for example, once an audiobook
-          is added to the bundle. This never affects anyone who has already purchased: your access
-          doesn't change, and any future digital additions to the bundle (like the audiobook) are
+          We may change the price for new purchases at any time. This never affects anyone who
+          has already purchased: your access
+          doesn't change, and any future digital additions to the bundle are
           yours at no extra cost.
         </P>
 

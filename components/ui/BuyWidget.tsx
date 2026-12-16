@@ -70,11 +70,11 @@ export default function BuyWidget() {
               className="font-mono text-[9px] tracking-[0.16em] uppercase mb-2 block"
               style={{ color: 'rgba(220,195,255,0.6)' }}
             >
-              App + Ebook — The Transmission
+              App + Ebook + Audiobook
             </span>
 
             <div className="flex items-baseline gap-2 mb-3">
-              <span className="font-display text-[1.3rem] font-light" style={{ color: '#f8f5ff' }}>$97</span>
+              <span className="font-display text-[1.3rem] font-light" style={{ color: '#f8f5ff' }}>$147</span>
               <span className="font-mono text-[10px]" style={{ color: 'rgba(220,195,255,0.55)' }}>one time</span>
             </div>
 

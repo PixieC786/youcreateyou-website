@@ -78,7 +78,7 @@ const FAQS = [
   },
   {
     q: 'Is this a subscription?',
-    a: '$97, one time. Lifetime access to the ebook and every portal in the app — nothing to cancel, nothing that renews.',
+    a: '$147, one time. Lifetime access to the ebook, the audiobook and every portal in the app — nothing to cancel, nothing that renews.',
   },
   {
     q: 'What if it doesn’t work for me?',
@@ -94,7 +94,7 @@ const FAQS = [
   },
   {
     q: 'Is there a physical or audio version?',
-    a: 'Not yet. Right now it’s ebook + app. An audiobook is coming — buy today and it’s yours free the moment it ships, no extra charge. Wait, and the bundle becomes $147 with the audiobook included from the start.',
+    a: 'The full audiobook is included and lives inside the app, alongside the ebook. A hardcover edition with the physical YCY Journal is coming soon.',
   },
 ]
 
@@ -525,7 +525,7 @@ export default function TheTransmissionPage() {
               Ebook + lifetime app access · read inside the app · one time
             </p>
             <p className="font-mono text-[9px] tracking-[0.15em] uppercase" style={{ color: 'rgba(200,166,255,0.55)' }}>
-              $147 once the audiobook ships — yours free today if you buy now
+              Full audiobook included — over 5 hours, inside the app
             </p>
             <Link
               href="/the-transmission/preview"
