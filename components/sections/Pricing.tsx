@@ -98,7 +98,7 @@ function WaitlistForm() {
         variant="secondary"
         size="lg"
         disabled={status === 'submitting'}
-        className="w-full justify-center"
+        className="w-full justify-center max-sm:!px-3 max-sm:!tracking-[0.14em]"
       >
         {status === 'submitting' ? 'Joining…' : "Tell Me When It's Ready"}
       </Button>
