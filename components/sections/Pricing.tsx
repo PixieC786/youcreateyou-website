@@ -7,7 +7,8 @@ import { motion } from 'framer-motion'
 import SectionLabel from '@/components/ui/SectionLabel'
 import Button from '@/components/ui/Button'
 import ListenTransmission from '@/components/ui/ListenTransmission'
-import { beginCheckout } from '@/lib/checkout'
+import HardcoverCheckout from '@/components/ui/HardcoverCheckout'
+import { beginCheckout, HARDCOVER_OPEN } from '@/lib/checkout'
 import { useHoldAnchor } from '@/lib/useHoldAnchor'
 import { supabase } from '@/lib/supabase'
 
@@ -237,9 +238,11 @@ export default function Pricing() {
             className="relative rounded-2xl overflow-hidden h-full flex flex-col"
             style={CARD_STYLE(false)}
           >
-            <div className="absolute top-4 left-4 z-10 font-mono text-[10px] tracking-[0.22em] uppercase px-4 py-2 rounded-full bg-[rgba(240,236,255,0.1)] text-[rgba(240,236,255,0.85)] font-medium">
-              Coming Soon
-            </div>
+            {!HARDCOVER_OPEN && (
+              <div className="absolute top-4 left-4 z-10 font-mono text-[10px] tracking-[0.22em] uppercase px-4 py-2 rounded-full bg-[rgba(240,236,255,0.1)] text-[rgba(240,236,255,0.85)] font-medium">
+                Coming Soon
+              </div>
+            )}
 
             <div className="relative aspect-[4/3] w-full">
               <Image
@@ -312,7 +315,7 @@ export default function Pricing() {
                 </li>
               </ul>
 
-              <WaitlistForm />
+              {HARDCOVER_OPEN ? <HardcoverCheckout anchor="#pricing" /> : <WaitlistForm />}
             </div>
           </motion.div>
 

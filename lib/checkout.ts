@@ -51,3 +51,30 @@ export function captureAbandonedEmail(email: string): void {
     body: JSON.stringify({ email }),
   }).catch(() => {})
 }
+
+// The hardcover bundle. While this is false the card keeps its sign-up form.
+// The server has its own switch and refuses to sell until that is on too.
+export const HARDCOVER_OPEN = false
+
+// Opens the $197 hardcover checkout for one country. Returns a message to show
+// when it can't (sold out, for example); otherwise the page moves to Stripe.
+export async function beginHardcoverCheckout(country: string): Promise<string | null> {
+  trackEvent('begin_checkout', {
+    currency: 'USD',
+    value: 197,
+    items: [{ item_id: 'hardcover_bundle', item_name: 'The Transmission — Hardcover Bundle' }],
+  })
+  try {
+    const res = await fetch(`${YCY_SUPABASE_URL}/functions/v1/create-hardcover-checkout`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'apikey': YCY_SUPABASE_KEY },
+      body: JSON.stringify({ country, cancelUrl: window.location.href }),
+    })
+    const data = await res.json()
+    if (!data.url) return data.error || 'Could not open checkout. Please try again.'
+    window.location.href = data.url
+    return null
+  } catch {
+    return 'Could not open checkout. Please try again.'
+  }
+}
