@@ -9,7 +9,7 @@ import SectionLabel from '@/components/ui/SectionLabel'
 import Button from '@/components/ui/Button'
 import BeginPracticeButton from '@/components/ui/BeginPracticeButton'
 import AudioSample from '@/components/ui/AudioSample'
-import { captureAbandonedEmail } from '@/lib/checkout'
+import { captureAbandonedEmail, HARDCOVER_OPEN } from '@/lib/checkout'
 
 const EASE = [0.22, 1, 0.36, 1] as const
 
@@ -81,7 +81,8 @@ const FAQS = [
   },
   {
     q: 'What if it doesn’t work for me?',
-    a: 'You have 90 days. If you’ve genuinely given the practice a try and it still didn’t land, email us and we’ll take care of it — no hoops.',
+    a: 'You have 90 days. If you’ve genuinely given the practice a try and it still didn’t land, email us and we’ll take care of it — no hoops.'
+      + (HARDCOVER_OPEN ? ' That is for the digital bundle. The hardcover bundle can be returned within 30 days.' : ''),
   },
   {
     q: 'I don’t have the app yet — what happens after I buy?',
@@ -93,7 +94,10 @@ const FAQS = [
   },
   {
     q: 'Is there a physical or audio version?',
-    a: 'The full audiobook is included and lives inside the app, alongside the ebook. A hardcover edition with the physical YCY Journal is coming soon.',
+    a: 'The full audiobook is included and lives inside the app, alongside the ebook. '
+      + (HARDCOVER_OPEN
+        ? 'The hardcover bundle adds the printed book and the physical YCY Journal, shipped to you.'
+        : 'A hardcover edition with the physical YCY Journal is coming soon.'),
   },
 ]
 

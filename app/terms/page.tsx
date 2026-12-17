@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { HARDCOVER_OPEN } from '@/lib/checkout'
 
 export const metadata = {
   title: 'Terms of Service — You Create You',
@@ -148,7 +149,37 @@ export default function TermsPage() {
           cancel.
         </P>
 
-        <H3>Refunds</H3>
+        {HARDCOVER_OPEN && (
+          <>
+            <H3>The hardcover bundle</H3>
+            <P>
+              The hardcover bundle is the printed book and The Journal, shipped to you, together
+              with the ebook, the audiobook and lifetime access to the app. It is a
+              <Strong> $197, one-time payment</Strong>, plus shipping outside the United States and
+              any sales tax, both shown before you pay.
+            </P>
+
+            <H3>Shipping</H3>
+            <P>
+              We ship within <Strong>3 business days</Strong> of your order, to the United States,
+              Canada, the United Kingdom, Australia and New Zealand. Your country may charge import
+              tax or customs fees on delivery. These are not included in the price and are paid by you.
+            </P>
+
+            <H3>Hardcover returns</H3>
+            <P>
+              You can return the hardcover bundle within <Strong>30 days</Strong> of receiving it, in
+              good condition, for a refund of its price. You pay the return shipping, and app access
+              ends when the refund is made. If it arrives damaged, email us and we will replace it at
+              no cost to you. To start a return, email{' '}
+              <a href="mailto:hello@youcreateyou.life" style={{ color: 'rgba(210,175,255,0.8)' }}>
+                hello@youcreateyou.life
+              </a>. None of this limits the rights your local law gives you.
+            </P>
+          </>
+        )}
+
+        <H3>{HARDCOVER_OPEN ? 'Digital bundle refunds' : 'Refunds'}</H3>
         <P>
           If you've genuinely given the practice a try — checked in with your Frequency, opened
           your journal, spent real time with the Transmissions — and it still didn't land the way

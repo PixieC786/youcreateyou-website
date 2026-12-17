@@ -62,6 +62,7 @@ export default function HardcoverCheckout({ anchor }: { anchor: string }) {
         ))}
       </select>
       <p className="font-body text-[12px] leading-[1.6] text-[rgba(235,228,255,0.5)]">
+        Ships within 3 business days. 30-day returns, you pay return shipping.{' '}
         {country === 'US'
           ? 'Sales tax is added at checkout where it applies.'
           : 'Your country may charge import tax or customs fees on delivery. These are paid by you.'}
