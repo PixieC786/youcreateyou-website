@@ -85,7 +85,7 @@ const FAQS = [
   },
   {
     q: 'I don’t have the app yet — what happens after I buy?',
-    a: 'Your account is created automatically at checkout. Open the app on any device and you’re already signed in — no separate signup, no password to set up first.',
+    a: 'Your account is created automatically at checkout, and the app opens already signed in on the device you buy on. On any other device, sign in with the same email and we’ll send you a code. No password to set up.',
   },
   {
     q: 'Can I read on my phone and my computer?',
