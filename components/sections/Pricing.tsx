@@ -256,7 +256,7 @@ export default function Pricing() {
             </div>
 
             <div className="p-7 md:p-8 flex flex-col flex-1">
-              <p className="font-mono text-[11px] tracking-[0.3em] uppercase text-[rgba(200,138,255,0.8)] mb-2">Premium</p>
+              <p className="font-mono text-[11px] tracking-[0.3em] uppercase text-[rgba(200,138,255,0.8)] mb-2">Print + Digital</p>
               <h3 className="font-display italic font-light text-[1.75rem] text-[#f0ecff] leading-tight mb-1">Hardcover Bundle</h3>
               <p className="font-body text-[13px] text-[rgba(235,228,255,0.5)] mb-5">Hardcover + Audiobook + Ebook + The Journal + App</p>
 
@@ -299,7 +299,7 @@ export default function Pricing() {
                   <span aria-hidden className="mt-[3px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px]" style={{ background: 'rgba(179,136,255,0.16)', color: 'rgba(210,175,255,0.95)' }}>✓</span>
                   <span>
                     <span className="font-body text-[15px]" style={{ color: 'rgba(240,236,255,0.88)' }}>Limited Edition Hardcover</span>
-                    <span className="block font-body text-[13px] leading-[1.6] text-[rgba(235,228,255,0.5)] mt-0.5">Premium print with 430 pages</span>
+                    <span className="block font-body text-[13px] leading-[1.6] text-[rgba(235,228,255,0.5)] mt-0.5">Printed hardcover, 430 pages</span>
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
