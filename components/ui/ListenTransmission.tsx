@@ -18,7 +18,7 @@ export default function ListenTransmission() {
             <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
             <path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z" />
           </svg>
-          Listen to Transmission 12
+          Listen to Transmission 1
         </button>
       )}
       {open && <AudioSample />}

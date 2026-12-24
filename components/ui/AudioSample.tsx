@@ -54,11 +54,11 @@ export default function AudioSample() {
       style={{ border: '1px solid rgba(210,175,255,0.15)', background: 'rgba(210,175,255,0.04)' }}
     >
       <p className="font-mono text-[9px] tracking-[0.2em] uppercase mb-3" style={{ color: 'rgba(210,175,255,0.6)' }}>
-        Listen free — Transmission XII · Your Purpose Was Never Lost
+        Listen free — Transmission One · The Mirror
       </p>
 
       <audio ref={audioRef} preload="none">
-        <source src="/audio/transmission-12.mp3" type="audio/mpeg" />
+        <source src="/audio/transmission-01.mp3" type="audio/mpeg" />
       </audio>
 
       <div className="flex items-center gap-3">
