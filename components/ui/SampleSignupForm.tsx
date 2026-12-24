@@ -55,7 +55,7 @@ export default function SampleSignupForm() {
           <p className="font-body text-[1.02rem] leading-[1.8] mb-7" style={{ color: 'rgba(235,228,255,0.65)' }}>
             <em>The Thoughts You Think Are Thinking You</em>, in full. Sent by Zirka, free.
           </p>
-          <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-2.5 max-w-md mx-auto">
+          <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-2.5 max-w-lg mx-auto">
             <input
               type="text"
               tabIndex={-1}
@@ -74,9 +74,9 @@ export default function SampleSignupForm() {
               autoComplete="email"
               aria-label="Your email"
               suppressHydrationWarning
-              className="input-base px-5 py-3 text-sm"
+              className="input-base min-w-0 px-5 py-3 text-sm"
             />
-            <Button type="submit" variant="primary" size="md" disabled={status === 'submitting'}>
+            <Button type="submit" variant="primary" size="md" disabled={status === 'submitting'} className="whitespace-nowrap shrink-0">
               {status === 'submitting' ? 'Sending…' : 'Send Me Transmission Two'}
             </Button>
           </form>
