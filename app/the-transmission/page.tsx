@@ -1,7 +1,6 @@
 'use client'
 
 import { useState } from 'react'
-import { useRouter } from 'next/navigation'
 import { motion, AnimatePresence } from 'framer-motion'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -9,7 +8,7 @@ import SectionLabel from '@/components/ui/SectionLabel'
 import Button from '@/components/ui/Button'
 import BeginPracticeButton from '@/components/ui/BeginPracticeButton'
 import AudioSample from '@/components/ui/AudioSample'
-import { captureAbandonedEmail, HARDCOVER_OPEN } from '@/lib/checkout'
+import { HARDCOVER_OPEN } from '@/lib/checkout'
 
 const EASE = [0.22, 1, 0.36, 1] as const
 
@@ -134,18 +133,8 @@ const BOOK_JSON_LD = {
 }
 
 export default function TheTransmissionPage() {
-  const router = useRouter()
-  const [email, setEmail] = useState('')
   const [openPhase, setOpenPhase] = useState<number | null>(null)
   const [openFaq, setOpenFaq] = useState<number | null>(null)
-
-  const unlockPreview = (e: React.FormEvent) => {
-    e.preventDefault()
-    if (!email.trim()) return
-    captureAbandonedEmail(email)
-    sessionStorage.setItem('ycy_preview_unlocked', '1')
-    router.push('/the-transmission/preview')
-  }
 
   return (
     <main className="relative overflow-hidden">
@@ -243,23 +232,11 @@ export default function TheTransmissionPage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.28, duration: 0.7, ease: EASE }}
             >
-              <form onSubmit={unlockPreview} className="flex flex-col sm:flex-row gap-2.5 max-w-md">
-                <input
-                  type="email"
-                  value={email}
-                  onChange={e => setEmail(e.target.value)}
-                  placeholder="Enter your email"
-                  required
-                  aria-label="Email address"
-                  suppressHydrationWarning
-                  className="input-base px-5 py-3 text-sm"
-                />
-                <Button type="submit" variant="primary" size="lg">
-                  Get Transmission One — Free
-                </Button>
-              </form>
+              <Button href="/the-transmission/preview" variant="primary" size="lg">
+                Read Transmission One — Free
+              </Button>
               <p className="font-mono text-[9px] tracking-[0.15em] uppercase mt-4 mb-6" style={{ color: 'rgba(210,175,255,0.4)' }}>
-                The opening Transmission, unlocked instantly
+                The opening Transmission, free to read and to listen
               </p>
               <AudioSample />
             </motion.div>

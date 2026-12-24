@@ -1,12 +1,10 @@
 'use client'
 
-import { useState, useEffect } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion } from 'framer-motion'
 import Link from 'next/link'
 import SectionLabel from '@/components/ui/SectionLabel'
-import Button from '@/components/ui/Button'
 import BeginPracticeButton from '@/components/ui/BeginPracticeButton'
-import { captureAbandonedEmail } from '@/lib/checkout'
+import SampleSignupForm from '@/components/ui/SampleSignupForm'
 
 const EASE = [0.22, 1, 0.36, 1] as const
 
@@ -77,20 +75,6 @@ function PullQuote({ text }: { text: string }) {
 }
 
 export default function TransmissionPreviewPage() {
-  const [email, setEmail] = useState('')
-  const [unlocked, setUnlocked] = useState(false)
-
-  useEffect(() => {
-    if (sessionStorage.getItem('ycy_preview_unlocked')) setUnlocked(true)
-  }, [])
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
-    if (!email.trim()) return
-    captureAbandonedEmail(email)
-    setUnlocked(true)
-  }
-
   return (
     <main className="relative overflow-hidden pt-28 pb-24">
       <div aria-hidden className="fixed inset-0 pointer-events-none" style={{ zIndex: 0 }}>
@@ -102,50 +86,7 @@ export default function TransmissionPreviewPage() {
         }} />
       </div>
 
-      <AnimatePresence mode="wait">
-        {!unlocked ? (
-          <motion.div
-            key="gate"
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -12 }}
-            transition={{ duration: 0.6, ease: EASE }}
-            className="relative z-10 container-prose mx-auto text-center"
-          >
-            <SectionLabel text="A free Transmission" className="mb-6" />
-            <h1
-              className="font-display font-light italic leading-[1.2] mb-5 text-[clamp(2rem,4vw,2.8rem)]"
-              style={{ color: '#f8f5ff' }}
-            >
-              Transmission One
-            </h1>
-            <p
-              className="font-body text-[1.02rem] leading-[1.9] mb-10 max-w-[48ch] mx-auto"
-              style={{ color: 'rgba(235,228,255,0.65)' }}
-            >
-              Enter your email and we&apos;ll unlock &ldquo;The Mirror&rdquo; right here — the
-              opening Transmission from the book, in full, free.
-            </p>
-
-            <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-2.5 max-w-md mx-auto">
-              <input
-                type="email"
-                value={email}
-                onChange={e => setEmail(e.target.value)}
-                placeholder="Enter your email"
-                required
-                aria-label="Email address"
-                suppressHydrationWarning
-                className="input-base px-5 py-3 text-sm"
-              />
-              <Button type="submit" variant="primary" size="md">
-                Unlock Transmission One
-              </Button>
-            </form>
-          </motion.div>
-        ) : (
           <motion.article
-            key="reading"
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: EASE }}
@@ -159,6 +100,13 @@ export default function TransmissionPreviewPage() {
               >
                 The Mirror
               </h1>
+              <a
+                href="#transmission-two"
+                className="inline-block font-mono text-[10px] tracking-[0.15em] uppercase mt-6 transition-colors duration-200"
+                style={{ color: 'rgba(210,175,255,0.5)' }}
+              >
+                Transmission Two can come to your inbox, free ↓
+              </a>
             </div>
 
 
@@ -189,7 +137,9 @@ export default function TransmissionPreviewPage() {
               <PullQuote text={PULL_5} />
             </div>
 
-            <div className="container-prose mx-auto"><div className="divider-glow my-4" /></div>
+            <SampleSignupForm />
+
+            <div className="container-prose mx-auto mt-14"><div className="divider-glow my-4" /></div>
 
             <div className="text-center mt-14 flex flex-col items-center gap-5">
               <p className="font-display italic text-[1.05rem] leading-[1.7] max-w-[42ch]" style={{ color: 'rgba(220,195,255,0.7)' }}>
@@ -208,8 +158,6 @@ export default function TransmissionPreviewPage() {
               </Link>
             </div>
           </motion.article>
-        )}
-      </AnimatePresence>
     </main>
   )
 }

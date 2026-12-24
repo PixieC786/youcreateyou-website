@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Read Transmission One, Free — You Create You',
   description:
-    '"The Mirror" — the opening Transmission from The Transmission, by Zirka Ray. Enter your email and read it in full, free.',
+    '"The Mirror" — the opening Transmission from The Transmission, by Zirka Ray. Read it in full, free.',
   openGraph: {
     title: 'Transmission One, Free — The Transmission',
     description: '"The Mirror" — the opening Transmission from The Transmission, by Zirka Ray.',
