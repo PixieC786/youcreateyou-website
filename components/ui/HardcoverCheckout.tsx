@@ -8,10 +8,10 @@ import { beginHardcoverCheckout } from '@/lib/checkout'
 // which sets what is actually charged.
 const DESTINATIONS = [
   { code: 'US', name: 'United States', shipping: 0 },
-  { code: 'CA', name: 'Canada', shipping: 40 },
-  { code: 'GB', name: 'United Kingdom', shipping: 55 },
-  { code: 'AU', name: 'Australia', shipping: 65 },
-  { code: 'NZ', name: 'New Zealand', shipping: 65 },
+  { code: 'CA', name: 'Canada', shipping: 50 },
+  { code: 'GB', name: 'United Kingdom', shipping: 65 },
+  { code: 'AU', name: 'Australia', shipping: 80 },
+  { code: 'NZ', name: 'New Zealand', shipping: 80 },
 ]
 
 // Safari ignores the dark background unless its own menu style is turned off,
