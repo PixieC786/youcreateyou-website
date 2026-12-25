@@ -161,7 +161,7 @@ export default function TermsPage() {
 
             <H3>Shipping</H3>
             <P>
-              We ship within <Strong>3 business days</Strong> of your order, to the United States,
+              We ship within <Strong>5 business days</Strong> of your order, to the United States,
               Canada, the United Kingdom, Australia and New Zealand. Your country may charge import
               tax or customs fees on delivery. These are not included in the price and are paid by you.
             </P>
