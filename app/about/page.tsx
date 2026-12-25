@@ -92,12 +92,11 @@ export default function AboutPage() {
             </Quote>
 
             <p>
-              What was not expected was what happened when others began to practice it.
+              What was not expected was how far it reaches.
             </p>
 
             <p>
-              Not just the personal shifts — though those were real, and they were deep.
-              Something larger began to move. When a human truly remembers who they are —
+              The personal shifts were real, and they were deep. But something larger began to move. When a human truly remembers who they are —
               in the body, in the quiet, beneath all the borrowed noise — they do not only
               change themselves. They change what is possible around them.
               They become a different signal in the world.
