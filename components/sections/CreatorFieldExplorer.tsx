@@ -97,9 +97,14 @@ function PhoneFrame({ children }: { children: React.ReactNode }) {
 
 function FieldHeader() {
   return (
-    <p className="font-mono text-[6.5px] tracking-[0.2em] uppercase text-[rgba(179,136,255,0.42)] text-center mb-3">
-      The Creator Field ✦
-    </p>
+    <div className="text-center mb-3">
+      <p className="font-mono text-[6.5px] tracking-[0.2em] uppercase text-[rgba(179,136,255,0.42)]">
+        The Creator Field ✦
+      </p>
+      <span className="inline-block mt-1.5 px-1.5 py-[1px] rounded-full border border-[rgba(179,136,255,0.2)] font-mono text-[5.5px] tracking-[0.18em] uppercase text-[rgba(240,236,255,0.5)]">
+        Example posts
+      </span>
+    </div>
   )
 }
 

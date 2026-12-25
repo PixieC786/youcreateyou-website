@@ -154,7 +154,7 @@ export default function Constellations() {
               className="font-body font-light text-[rgba(240,236,255,0.32)]"
               style={{ fontSize: '0.75rem' }}
             >
-              Every dot is a human, practicing. Right now.
+              Every light is love sent from somewhere in the world.
             </p>
           </motion.div>
 
@@ -193,7 +193,7 @@ export default function Constellations() {
             className="font-body font-light text-[rgba(240,236,255,0.32)]"
             style={{ fontSize: 'clamp(0.75rem, 1vw, 0.875rem)' }}
           >
-            Every dot is a human, practicing. Right now.
+            Every light is love sent from somewhere in the world.
           </p>
         </motion.div>
 
