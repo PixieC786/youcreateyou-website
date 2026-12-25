@@ -21,6 +21,7 @@ const ARROW =
 
 export default function HardcoverCheckout({ anchor }: { anchor: string }) {
   const [country, setCountry] = useState('US')
+  const [isPickingCountry, setIsPickingCountry] = useState(false)
   const [isOpening, setIsOpening] = useState(false)
   const [message, setMessage] = useState<string | null>(null)
 
@@ -45,28 +46,26 @@ export default function HardcoverCheckout({ anchor }: { anchor: string }) {
 
   return (
     <div className="flex flex-col gap-3 mt-auto">
-      <label htmlFor="ship-to" className="font-body text-[13px] text-[rgba(235,228,255,0.6)]">
-        Ship to
-      </label>
-      <select
-        id="ship-to"
-        value={country}
-        onChange={e => { setCountry(e.target.value); setMessage(null) }}
-        style={{ backgroundImage: ARROW, backgroundRepeat: 'no-repeat', backgroundPosition: 'right 16px center' }}
-        className="appearance-none bg-[#1a1430] border border-[rgba(179,136,255,0.18)] rounded-lg pl-4 pr-10 py-3.5 font-body text-[16px] text-[rgba(240,236,255,0.9)] focus:outline-none focus:border-[rgba(179,136,255,0.45)] transition-colors"
-      >
-        {DESTINATIONS.map(d => (
-          <option key={d.code} value={d.code}>
-            {d.name}: {d.shipping ? `$${d.shipping} shipping` : 'free shipping'}
-          </option>
-        ))}
-      </select>
-      <p className="font-body text-[12px] leading-[1.6] text-[rgba(235,228,255,0.5)]">
-        Ships within 5 business days. 30-day returns, you pay return shipping.{' '}
-        {country === 'US'
-          ? 'Sales tax is added at checkout where it applies.'
-          : 'Your country may charge import tax or customs fees on delivery. These are paid by you.'}
-      </p>
+      {isPickingCountry && (
+        <>
+          <label htmlFor="ship-to" className="font-body text-[13px] text-[rgba(235,228,255,0.6)]">
+            Ship to
+          </label>
+          <select
+            id="ship-to"
+            value={country}
+            onChange={e => { setCountry(e.target.value); setMessage(null) }}
+            style={{ backgroundImage: ARROW, backgroundRepeat: 'no-repeat', backgroundPosition: 'right 16px center' }}
+            className="appearance-none bg-[#1a1430] border border-[rgba(179,136,255,0.18)] rounded-lg pl-4 pr-10 py-3.5 font-body text-[16px] text-[rgba(240,236,255,0.9)] focus:outline-none focus:border-[rgba(179,136,255,0.45)] transition-colors"
+          >
+            {DESTINATIONS.map(d => (
+              <option key={d.code} value={d.code}>
+                {d.name}: {d.shipping ? `$${d.shipping} shipping` : 'free shipping'}
+              </option>
+            ))}
+          </select>
+        </>
+      )}
       {message && (
         <p role="alert" className="font-body text-[13px] text-center text-[rgba(255,140,140,0.85)]">{message}</p>
       )}
@@ -79,6 +78,18 @@ export default function HardcoverCheckout({ anchor }: { anchor: string }) {
       >
         {isOpening ? 'Opening…' : 'Get The Hardcover ✦'}
       </Button>
+      {!isPickingCountry && (
+        <p className="font-body text-[12px] text-center text-[rgba(235,228,255,0.5)]">
+          Free US shipping ·{' '}
+          <button
+            type="button"
+            onClick={() => setIsPickingCountry(true)}
+            className="underline underline-offset-4 decoration-[rgba(179,136,255,0.4)] text-[rgba(200,166,255,0.85)] hover:text-[rgba(220,196,255,1)] focus-visible:outline focus-visible:outline-1 focus-visible:outline-[rgba(179,136,255,0.6)] rounded-sm transition-colors"
+          >
+            Shipping outside the US?
+          </button>
+        </p>
+      )}
     </div>
   )
 }
