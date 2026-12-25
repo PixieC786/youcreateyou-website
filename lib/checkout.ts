@@ -54,7 +54,7 @@ export function captureAbandonedEmail(email: string): void {
 
 // The hardcover bundle. While this is false the card keeps its sign-up form.
 // The server has its own switch and refuses to sell until that is on too.
-export const HARDCOVER_OPEN = false
+export const HARDCOVER_OPEN = true
 
 // Opens the $197 hardcover checkout for one country. Returns a message to show
 // when it can't (sold out, for example); otherwise the page moves to Stripe.
