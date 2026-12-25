@@ -121,9 +121,9 @@ export default function TermsPage() {
 
         <H2>Your account</H2>
         <P>
-          You can use this app without an account — your practice data lives on your device.
-          If you choose to sign in with your email for cloud sync across devices, you are
-          responsible for keeping your email account secure since a magic link is sent there.
+          Your access comes with your purchase and is tied to the email you bought with. When
+          you sign in on a device, we send a one-time code to that email, so please keep your
+          email account secure.
         </P>
         <P>
           You agree that the email you provide is yours, that you are at least 13 years old,
@@ -228,7 +228,7 @@ export default function TermsPage() {
         <P>
           The app's design, code, copy, voice recordings, wisdom prompts, sacred sequences,
           daily practices, and overall structure are owned by You Create You. You are welcome
-          to use the app personally while you have an active subscription. You may not:
+          to use the app personally with your lifetime access. You may not:
         </P>
         <ul className="ml-5 mb-6 list-disc">
           <Li>Copy, redistribute, or rebrand the app or its contents.</Li>
@@ -298,7 +298,7 @@ export default function TermsPage() {
 
         <p className="font-mono text-[9px] tracking-[0.2em] uppercase"
           style={{ color: 'rgba(179,136,255,0.35)' }}>
-          Last updated: May 1, 2026
+          Last updated: December 24, 2026
         </p>
 
       </div>
